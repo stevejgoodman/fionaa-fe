@@ -1,6 +1,5 @@
 import { cn } from "@/lib/utils";
 import { Thread } from "@langchain/langgraph-sdk";
-import { ThreadIdCopyable } from "./thread-id";
 import { InboxItemStatuses } from "./statuses";
 import { format } from "date-fns";
 import { useQueryParams } from "../hooks/use-query-params";

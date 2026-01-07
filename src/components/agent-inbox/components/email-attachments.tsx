@@ -29,7 +29,7 @@ function extractFilenameFromUrl(url: string): string | null {
     if (filename && filename.length > 0) {
       return decodeURIComponent(filename);
     }
-  } catch (e) {
+  } catch (_e) {
     // If URL parsing fails, try to extract from string
     const parts = url.split("/");
     const lastPart = parts[parts.length - 1];
@@ -770,7 +770,7 @@ function PdfAttachmentViewer({
     return (
       <div className="p-3 border border-gray-200 rounded-md bg-gray-50">
         <p className="text-sm text-gray-600">
-          PDF attachment "{attachment.filename}" has no accessible content.
+          PDF attachment &quot;{attachment.filename}&quot; has no accessible content.
         </p>
       </div>
     );

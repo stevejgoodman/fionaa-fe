@@ -87,7 +87,7 @@ export function AddAgentInboxDialog({
     // Validate URL format
     try {
       new URL(deploymentUrl);
-    } catch (error) {
+    } catch (_error) {
       setErrorMessage(
         "Invalid deployment URL format. Please enter a valid URL (e.g., https://my-agent.default.us.langgraph.app or http://localhost:8123)"
       );

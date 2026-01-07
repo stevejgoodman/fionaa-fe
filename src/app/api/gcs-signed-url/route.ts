@@ -37,7 +37,7 @@ export async function POST(request: NextRequest) {
         typeof serviceAccountKey === "string"
           ? JSON.parse(serviceAccountKey)
           : serviceAccountKey;
-    } catch (e) {
+    } catch (_e) {
       return NextResponse.json(
         { error: "Invalid service account key format" },
         { status: 400 }

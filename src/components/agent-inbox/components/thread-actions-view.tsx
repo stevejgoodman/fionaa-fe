@@ -7,7 +7,7 @@ import {
   AlertCircle,
   Loader,
 } from "lucide-react";
-import { ThreadData, GenericThreadData, Email, EmailAttachment } from "../types";
+import { ThreadData, GenericThreadData } from "../types";
 import useInterruptedActions from "../hooks/use-interrupted-actions";
 import { constructOpenInStudioURL } from "../utils";
 import { ThreadIdCopyable } from "./thread-id";
